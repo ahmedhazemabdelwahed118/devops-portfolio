@@ -1,24 +1,18 @@
 # Project 1: Containerize a small web app
 
 Goal: run a small web app in Docker with a small, secure image.
-
-## Note
- 
-Replace these env {$} values with your own names or commands will fail 
-
-Ex : docker build -t my-image .
  
 ## Run it
 
-docker build -t $image-name .  #Build the image from docker file
+docker build -t my-image .  #Build the image from docker file
 
-docker run -d --name $ cont-name -p $port-number $image-name #run the container
+docker run -d --name my-cont -p 8080:8080 my-image #run the container
 
 ## Check it the container work 
 
 docker ps # check if container is up and running
 
-curl localhost:$port-number/health # Test the endpoint
+curl localhost:8080/health # Test the endpoint
 
 
 ## A problem I solved
