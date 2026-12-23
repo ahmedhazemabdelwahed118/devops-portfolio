@@ -1,5 +1,3 @@
-# devops-portfolio
-Hands-on DevOps projects: Docker, CI/CD, Kubernetes and Terraform
 # DevOps Portfolio
 
 I'm Ahmed Abdelwahed, a DevOps engineer in Cairo, Egypt.
