@@ -2,14 +2,20 @@
 
 Goal: run a small web app in Docker with a small, secure image.
 
+## Note
+ 
+Replace these env values with your own names
+
 ## Run it
 
-docker build -t $image-name .  # Build the image from docker file
-docker run -d --name $ cont-name -p $port-number $image-name # run the container
+docker build -t $image-name .  #Build the image from docker file
+
+docker run -d --name $ cont-name -p $port-number $image-name #run the container
 
 ## Check it the container work 
 
 docker ps # check if container is up and running
+
 curl localhost:$port-number/health # Test the endpoint
 
 
