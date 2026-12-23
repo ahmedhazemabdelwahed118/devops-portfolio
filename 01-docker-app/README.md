@@ -4,8 +4,10 @@ Goal: run a small web app in Docker with a small, secure image.
 
 ## Note
  
-Replace these env values with your own names
+Replace these env {$} values with your own names or commands will fail 
 
+Ex : docker build -t my-image .
+ 
 ## Run it
 
 docker build -t $image-name .  #Build the image from docker file
